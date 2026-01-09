@@ -1,0 +1,7 @@
+-------------------------------------------------------------------------------
+Test set: com.nt.Stubbing.ProductServiceTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.04 s <<< FAILURE! - in com.nt.Stubbing.ProductServiceTest
+testAddProduct_stubPrivateValidateMethod  Time elapsed: 0.005 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "java.lang.instrument.Instrumentation.retransformClasses(java.lang.Class[])" because "mockit.internal.startup.Startup.instrumentation" is null
+

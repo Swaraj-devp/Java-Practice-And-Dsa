@@ -1,0 +1,27 @@
+package com.nt.Day01;
+
+public class D01SecondLargestElement {
+
+	public static void main(String[] args) {
+		
+		int [] arr = {3,4,6,7,8,1,3,4,9,10};
+		
+		int max = Integer.MIN_VALUE, secondMax =Integer.MIN_VALUE;
+		
+		
+		for (int i = 0; i < arr.length; i++) {
+			
+			if (arr[i]>max) {
+				
+				secondMax =max;
+				max =arr[i];
+				
+			}else if(arr[i]>secondMax &&arr[i]!=max) {
+				
+				secondMax =arr[i];
+			}
+		}
+		
+		System.out.println(secondMax);
+	}
+}
